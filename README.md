@@ -1,4 +1,4 @@
-# Go Prometheus Monitoring
+# Go Prometheus Grafana Monitoring
 
 This repo contains a simple Golang application that exposes a few endpoints to demonstrate how to monitor a Golang application using Prometheus and Grafana. 
 
@@ -147,9 +147,3 @@ docker-compose up --build
 For more information, check the related [use case guide](https://docs.docker.com/guides/go-promethus-monitoring).
 
 
-## License
-This project is licensed under the [Apache 2.0 License](/LICENSE).
-
-## Contributing
-
-Since this project is intended to support a specific use case guide, contributions are limited to bug fixes or security issues. If you have a question, feel free to open an issue!
